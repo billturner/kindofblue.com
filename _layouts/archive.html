@@ -3,9 +3,16 @@ layout: default
 ---
 <div class="home">
 
-  <h1 class="page-heading">{% include i18n.html value="archive" default="Blog Archive" %}</h1>
+  <header class="post-header">
+    <h2 class="post-title">{% include i18n.html value="archive" default="Blog Archive" %}</h2>
+  </header>
 
   {{ content }}
+
+  <h3 class="archive-heading">Tag Cloud</h3>
+  {% include tag_cloud.html %}
+
+  <h3 class="archive-heading">Chronological Archives</h3>
 
   {% capture site_lang %}{{ site.lang | default: "en" }}{% endcapture %}
 

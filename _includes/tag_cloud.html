@@ -1,0 +1,28 @@
+{%- comment -%}
+  Tag cloud: each tag links to its jekyll-archives page, sized by post count.
+  Based on the approach in https://walshbr.com/blog/jekyll-tag-clouds/
+  Adjust `min_size`/`max_size` (em) to change the spread.
+{%- endcomment -%}
+{%- assign min_size = 1.0 -%}
+{%- assign max_size = 2.0 -%}
+
+{%- assign min_count = 1000000 -%}
+{%- assign max_count = 0 -%}
+{%- for tag in site.tags -%}
+  {%- assign count = tag[1].size -%}
+  {%- if count < min_count %}{% assign min_count = count %}{% endif -%}
+  {%- if count > max_count %}{% assign max_count = count %}{% endif -%}
+{%- endfor -%}
+{%- assign spread = max_count | minus: min_count -%}
+{%- if spread == 0 %}{% assign spread = 1 %}{% endif -%}
+
+<p class="tag-cloud">
+  {%- assign sorted_tags = site.tags | sort -%}
+  {%- for tag in sorted_tags -%}
+    {%- assign count = tag[1].size -%}
+    {%- assign scaled = count | minus: min_count | times: 1.0 | divided_by: spread -%}
+    {%- assign range = max_size | minus: min_size -%}
+    {%- assign size = scaled | times: range | plus: min_size -%}
+    <a href="{{ tag[0] | slugify | prepend: '/tag/' | append: '/' | relative_url }}" style="font-size: {{ size }}em" title="{{ count }} post{% if count != 1 %}s{% endif %}">{{ tag[0] }}</a>
+  {% endfor -%}
+</p>

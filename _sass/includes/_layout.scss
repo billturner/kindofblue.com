@@ -53,6 +53,11 @@
     color: $text-color;
     line-height: $base-line-height;
     margin-bottom: 8px;
+
+    &:hover {
+      color: $brand-color;
+      text-decoration: underline;
+    }
   }
 }
 
@@ -88,13 +93,23 @@
   font-size: 20px;
 }
 
+.archive-heading {
+  font-size: 22px;
+}
+
+.tag-cloud {
+  margin-bottom: $spacing-unit;
+  line-height: 1.8;
+
+  a {
+    margin-right: 0.25em;
+    white-space: nowrap;
+  }
+}
+
 .post-list {
   margin-left: 0;
   list-style: none;
-
-  .post-link:hover {
-    text-decoration: none;
-  }
 
   > li {
     margin-bottom: $spacing-unit * 2;
@@ -111,7 +126,7 @@
   list-style: none;
 
   .post-link {
-    font-size: 24px;
+    font-size: 18px;
   }
 
   > li {
