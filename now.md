@@ -6,11 +6,20 @@ permalink: /now/
 
 In the spirit of [Derek Sivers'](https://sivers.org/ "Derek Sivers' website") ["now page"](http://nownownow.com/about 'About the now page'), here is a list of things I'm currently doing my best to focus my attention on.
 
-- Keep up with some sort of artistic activity
-  > I haven't done much with ink or watercolors, but I have been working at making some paper collages. In February of 2025, I did a month-long series of collages with the "Februllage" prompts. Some were good, and some were okay. However, I had a lot of fun. This year I'm going to keep up with making collages and dip into sketching when I can.
+- Making art when I can
 
-  > There's also a new-ish [Urban Sketchers group here in Pittsburgh](https://www.facebook.com/groups/456041198545362 'The Pittsburgh Urban Sketchers Facebook group'), and I'd like to begin attending some of their events.
-- Learn to paint with acrylics
-  > I've worked with watercolor paints for almost 15 years, but I have yet to work much with acrylic (or oil) paints. I'm beginning to experiment with acrylics when I find the time. I ended up getting a lot of my late grandmother's paints and I hope I can put them to good use.
+  > Since the last time I've updated the site, I've been working making analog collages. I participated in 2026's "Februllage" challenges, and I've made a few for my daughter for her new apartment. I've also been focusing on making some smaller sizes in order to someday share them (like with the "artist trading card" sizes).
 
-_Last updated: September 5, 2025_
+  > In my last "Now" update, I mentioned the [local Urban Sketcher group](https://www.instagram.com/urbansketcherspgh/). Well, I finally starting attending their get togethers this year. I haven't made every meetup, but I still try and make it when the night is free for me. It's still a bit awkward sketching in public (and among other artists), but when you're with a group it certainly makes it easier.
+
+  > And in 2027, _finally_ in 2027, I'm going to give acrylic painting a go. I have quite a bit of paint I've bought myself and even more I inherited from my late grandmother, and I want to put them to use.
+
+- Writing practice
+
+  > Lately I've been wanting to do a bit more writing, no matter the format. I've been scratching down some ideas for short stories and even some novels, but I haven't put anything down too seriously. Yet. There is a Pittsburgh-based SF publication I want to submit a story to in 2027.
+
+- Mobile app development
+
+  > I have a simple app idea I want to make, and I've started some tutorials on Udemy for learning iPhone app development. This may take a while, but I'm going to give it a shot.
+
+_Last updated: December 27, 2026_
